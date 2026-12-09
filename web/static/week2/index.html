@@ -1,0 +1,78 @@
+
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ร้านตัวอย่าง — แบบฟอร์มสัปดาห์ที่ 2</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <h1>ร้านตัวอย่าง</h1>
+    <p>เลือกสินค้าและจำนวนที่ต้องการ</p>
+
+    <nav>
+      <a href="#catalog">สินค้า</a>
+      <a href="#order-title">ตะกร้าตัวอย่าง</a>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="order-title">
+      <h2 id="order-title">แบบฟอร์มเลือกสินค้า</h2>
+
+      <form action="/week2/index.html" method="get">
+
+        <p>
+          <label for="productId">สินค้าที่สนใจ</label>
+          <select id="productId" name="productId" required>
+            <option value="">กรุณาเลือกสินค้า</option>
+            <option value="notebook">สมุดบันทึก</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="quantity">จำนวนที่สนใจ</label>
+          <input
+            id="quantity"
+            name="quantity"
+            type="number"
+            min="1"
+            value="1"
+            required
+          />
+        </p>
+
+        <button type="submit">ทดลองส่งข้อมูล</button>
+        <button type="reset">คืนค่าเริ่มต้น</button>
+
+      </form>
+    </section>
+
+    <section aria-labelledby="catalog-title">
+      <h2 id="catalog-title">รายการสินค้า</h2>
+
+      <div id="catalog">
+        <article>
+          <h3>สมุดบันทึก</h3>
+          <p>ปกอ่อน จำนวน 120 หน้า</p>
+          <p>ราคา <data value="129">129 บาท</data></p>
+        </article>
+
+        <article>
+          <h3>สมุดโน้ต</h3>
+          <p>สมุดจดบันทึกสำหรับใช้งานทั่วไป</p>
+          <p>ราคา <data value="99">99 บาท</data></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="/week2/index.html">เริ่มตัวอย่างใหม่</a>
+  </footer>
+
+</body>
+</html>

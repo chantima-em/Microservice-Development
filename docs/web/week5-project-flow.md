@@ -1,0 +1,13 @@
+# Week 5 — Web project flow
+- Group:
+- Selected topic:
+- In scope:
+- Out of scope:
+- Actors (ไม่เกิน 2):
+- Main user flow (1 เส้นทาง):
+- Business rules (3 ข้อ):
+- Failure cases (อย่างน้อย 2):
+- Page outline:
+- UI states: success / empty / rejected / network unavailable
+- ข้อความและสิ่งที่ผู้ใช้ทำได้ในแต่ละ state:
+- DOM map ของหน้าฝึกโหลดข้อมูล

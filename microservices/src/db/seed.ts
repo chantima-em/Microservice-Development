@@ -15,7 +15,8 @@ try {
         id: "demo-product-001",
         sku: "DEMO-001",
         name: "Sample notebook",
-        priceCents: 12900,
+        satang: 12900,
+        available: true,
         createdAt: new Date(),
       })
       .run();

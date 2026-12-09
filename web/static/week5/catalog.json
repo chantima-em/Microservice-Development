@@ -1,0 +1,12 @@
+[
+    {
+        "id": "notebook",
+        "name": "สมุด",
+        "unitPriceSatang": 12900
+    },
+    {
+        "id": "pen",
+        "name": "ปากกา",
+        "unitPriceSatang": 2500
+    }
+]
