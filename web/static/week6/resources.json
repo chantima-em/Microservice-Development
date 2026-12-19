@@ -1,0 +1,20 @@
+[
+  {
+    "id": "res-01",
+    "code": "ADP-USB-C",
+    "name": "USB-C Adapter",
+    "isActive": true
+  },
+  {
+    "id": "res-02",
+    "code": "CBL-HDMI-2M",
+    "name": "HDMI Cable",
+    "isActive": true
+  },
+  {
+    "id": "res-03",
+    "code": "CHG-LEG-01",
+    "name": "Legacy Charger",
+    "isActive": false
+  }
+]

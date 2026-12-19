@@ -1,12 +1,18 @@
 import { Elysia, t } from "elysia";
-import { authDemoRoutes } from './auth';
+import { authDemoRoutes } from "./auth";
+import { productRoutes } from "./product";
 
-export const app = new Elysia()
-  .use(authDemoRoutes)
-  .get(
-    "/health",
-    () => ({ status: "ok" as const }),
-    {
-      response: t.Object({ status: t.Literal("ok") }),
-    },
-  );
+export function createApp() {
+  return new Elysia()
+    .get(
+      "/health",
+      () => ({ status: "ok" as const }),
+      {
+        response: t.Object({ status: t.Literal("ok") }),
+      },
+    )
+    .use(productRoutes)
+    .use(authDemoRoutes);
+}
+
+export const app = createApp();

@@ -20,12 +20,32 @@
       </p>
       <h1 class="mt-1 text-3xl font-bold">Mini Ecommerce</h1>
     </div>
-    <a
-      class="rounded-lg border border-slate-300 px-4 py-2 text-sm hover:bg-white"
-      href="#catalog"
-    >
-      Catalog
-    </a>
+    <nav class="flex flex-wrap items-center gap-2" aria-label="Course pages">
+      <a
+        class="rounded-lg border border-slate-300 px-4 py-2 text-sm hover:bg-white"
+        href="#catalog"
+      >
+        Catalog
+      </a>
+      <a
+        class="rounded-lg border border-slate-300 px-4 py-2 text-sm hover:bg-white"
+        href="/week5"
+      >
+        Week 5
+      </a>
+      <a
+        class="rounded-lg border border-slate-300 px-4 py-2 text-sm hover:bg-white"
+        href="/week6-preview"
+      >
+        Week 6 Preview
+      </a>
+      <a
+        class="rounded-lg border border-slate-300 px-4 py-2 text-sm hover:bg-white"
+        href="/week6"
+      >
+        Week 6
+      </a>
+    </nav>
   </header>
 
   <section
