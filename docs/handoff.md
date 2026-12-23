@@ -4,13 +4,13 @@ This file is one replaceable checkpoint for another AI agent or session. It does
 
 ## Current checkpoint
 
-- **Task/status:** Student starter ready for an instructor-assigned task; no implementation task is active.
+- **Task/status:** Aligning the Week 7 account preview with the original slide; content now follows the speaker-note example, browser verification remains blocked by dependency metadata.
 - **Scope:** Two independent packages, `microservices/` and `web/`; shared English documentation.
-- **Branch:** Expected `main`; verify the actual checkout before working.
-- **Changes in progress:** None carried forward from the documentation refresh.
-- **Verification:** Documentation baseline reviewed on 2026-10-09; see [CR-0001](archive/0001-documentation-baseline.md). This was a documentation-only change; no new runtime pass is claimed.
-- **Blockers:** None for the documentation baseline. Package/runtime checks and skill discovery must be established in the environment used for the next task.
-- **Next action:** Read the user's task, verify the checkout below, select paths with [codemap](codemap.md), then follow the relevant testing and skill rules.
+- **Branch:** `Act1-3`; verify the actual checkout before continuing.
+- **Changes in progress:** `web/src/routes/week7/account/+page.svelte` matches the slide's speaker-note example: it says the URL can be opened before demo sign-in and that the page has no personal data or authorization check.
+- **Verification:** `bunx --no-install @sveltejs/mcp svelte-autofixer src/routes/week7/account/+page.svelte` reported no issues. The earlier Playwright run passed 12 of 17 tests; 5 failures were caused by the missing `/week7/account` route. After adding the route, browser tests could not run because Bun reported corrupted bin metadata and an `EBUSY` reinstall failure for `@rolldown/binding-win32-x64-msvc`.
+- **Blockers:** Repaired dependencies are required before the Vite build and focused Week 7 Playwright suite can be rerun.
+- **Next action:** Repair or replace `web/node_modules`, especially `@rolldown/binding-win32-x64-msvc`, then run `bun install --frozen-lockfile` and `bun run test:e2e -- e2e/week7-routing-load.spec.ts`.
 
 ## Resume
 
